@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi 👋, I'm Vishal Kumar
 
-<!--
-**vk8733168-debug/vk8733168-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 📊 Data Analytics Enthusiast
 
-Here are some ideas to get you started:
+I'm currently learning and building practical projects in Data Analytics, with a focus on turning raw data into meaningful business insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills & Tools
+
+- SQL / MySQL
+- Microsoft Excel
+- Power BI
+- Python
+- Pandas
+- Statistics & Data Analysis
+- Data Visualization
+
+### 🚀 Projects
+
+- 🍽️ [Swiggy Sales Dashboard](https://github.com/vk8733168-debug/swiggy-sales-dashboard) — Interactive sales dashboard built using Microsoft Excel.
+
+### 📚 Currently Learning
+
+- Advanced SQL
+- Python for Data Analysis
+- Power BI & DAX
+- Data Analytics & Business Intelligence
+
+### 🎓 Education
+
+**B.A. (Hons.) Economics**
+
+### 🤝 Connect With Me
+
+- LinkedIn: www.linkedin.com/in/vishal-kumar-887376338
